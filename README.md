@@ -18,6 +18,7 @@ A collection of SQL exercises and practical query solutions completed as part of
 | [Task 05 – NULL Handling & Date Operations](Task-05-Null-Handling-and-Date-Operations/README.md) | NULLIF, NVL, TO_CHAR, TO_DATE, ADD_MONTHS, INTERVAL |
 | [Task 06 – NULL Handling, CASE & DISTINCT](Task-06-Null-Handling-Case-and-Distinct/README.md) | TRIM, NULLIF, NULL sorting, CASE expressions, DISTINCT |
 | [Task 07 – Grouping & Aggregation](Task-07-Grouping-and-Aggregation/README.md) | GROUP BY, aggregate functions, HAVING, WHERE with groups, ORDER BY |
+| [Task 08 – Set Operators](Task-08-Set-Operators/README.md) | UNION, UNION ALL, INTERSECT, CASE expressions, combining query results |
 
 ## Repository Structure
 
