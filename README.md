@@ -1,2 +1,27 @@
-# sql-data-analytics-portfolio
-A collection of SQL exercises, queries, and practical data analysis projects using Oracle SQL.
+# SQL Data Analytics Portfolio
+
+A collection of SQL exercises and practical query solutions completed as part of my Data Analytics learning journey.
+
+## Environment
+- **SQL dialect:** Oracle SQL
+- **Practice platform:** FreeSQL.com
+- **Database schema:** Oracle HR sample schema (including `EMPLOYEES`, `JOBS`, and `LOCATIONS`)
+
+## Tasks
+
+| Task | Topics |
+|---|---|
+| [Task 01 – String Functions](Task-01-String-Functions/README.md) | Case conversion, string length, concatenation, aliases |
+| [Task 02 – String Manipulation & Sorting](Task-02-String-Manipulation-and-Sorting/README.md) | Substrings, trimming, padding, sorting, aggregate counts, NULL checks |
+| [Task 03 – Filtering & Conditions](Task-03-Filtering-and-Conditions/README.md) | WHERE, LIKE, logical operators, IN, NOT IN, BETWEEN |
+| [Task 04 – Date Functions](Task-04-Date-Functions/README.md) | Date extraction, date arithmetic, employment duration, sorting and row limiting |
+| [Task 05 – NULL Handling & Date Operations](Task-05-Null-Handling-and-Date-Operations/README.md) | NULLIF, NVL, TO_CHAR, TO_DATE, ADD_MONTHS, INTERVAL |
+
+## Repository Structure
+
+Each task folder contains the original PDF with the exercise questions and my SQL solutions, along with a README describing the concepts practiced.
+
+## Notes
+- The exercises use the Oracle HR sample schema available through FreeSQL.com.
+- Some exercises include more than one possible solution to compare different approaches.
+- This repository is a learning portfolio and may be expanded with additional SQL exercises and projects.
