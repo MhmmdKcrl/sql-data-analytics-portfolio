@@ -16,6 +16,7 @@ A collection of SQL exercises and practical query solutions completed as part of
 | [Task 03 – Filtering & Conditions](Task-03-Filtering-and-Conditions/README.md) | WHERE, LIKE, logical operators, IN, NOT IN, BETWEEN |
 | [Task 04 – Date Functions](Task-04-Date-Functions/README.md) | Date extraction, date arithmetic, employment duration, sorting and row limiting |
 | [Task 05 – NULL Handling & Date Operations](Task-05-Null-Handling-and-Date-Operations/README.md) | NULLIF, NVL, TO_CHAR, TO_DATE, ADD_MONTHS, INTERVAL |
+| [Task 06 – NULL Handling, CASE & DISTINCT](Task-06-Null-Handling-Case-and-Distinct/README.md) | TRIM, NULLIF, NULL sorting, CASE expressions, DISTINCT |
 
 ## Repository Structure
 
