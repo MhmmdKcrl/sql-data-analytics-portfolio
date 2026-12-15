@@ -17,10 +17,11 @@ A collection of SQL exercises and practical query solutions completed as part of
 | [Task 04 – Date Functions](Task-04-Date-Functions/README.md) | Date extraction, date arithmetic, employment duration, sorting and row limiting |
 | [Task 05 – NULL Handling & Date Operations](Task-05-Null-Handling-and-Date-Operations/README.md) | NULLIF, NVL, TO_CHAR, TO_DATE, ADD_MONTHS, INTERVAL |
 | [Task 06 – NULL Handling, CASE & DISTINCT](Task-06-Null-Handling-Case-and-Distinct/README.md) | TRIM, NULLIF, NULL sorting, CASE expressions, DISTINCT |
+| [Task 07 – Grouping & Aggregation](Task-07-Grouping-and-Aggregation/README.md) | GROUP BY, aggregate functions, HAVING, WHERE with groups, ORDER BY |
 
 ## Repository Structure
 
-Each task folder contains the original PDF with the exercise questions and my SQL solutions, along with a README describing the concepts practiced.
+Each task folder contains the original PDF with the exercise questions and a README describing the concepts practiced and query patterns.
 
 ## Notes
 - The exercises use the Oracle HR sample schema available through FreeSQL.com.
